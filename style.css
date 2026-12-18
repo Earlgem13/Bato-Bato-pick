@@ -16,7 +16,7 @@ body {
 
 #game {
   width: 100%;
-  max-width: 560px;
+  max-width: 1000px;
   margin: auto;
   font-size: 20px;
 }
