@@ -6,16 +6,19 @@ const lines = {
     " magaling pa si jownex sayo boi",
     " oh walang iiyak AHHAHA",
     " Bato-bato pick nalang nga grabeng katangahan nmn oh",
-    " wla tlga. close mo nlng boi"
+    " oh baka umiyak?"
   ],
   win: [
-    " Lakas tsamba amp.",
+    " Lakas tsamba ampt.",
     " papapwet ka?",
-    "isa panga bading nato"
+    " isa panga bading nato",
+    " daya ampt"
+    
   ],
   draw: [
     " gaya gaya amp bading ka siguro",
-    " lala mo John 3:16. i shall return"
+    " lala mo John 3:16. i shall return",
+    " Ayos boii"
   ]
 };
 
