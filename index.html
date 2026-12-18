@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bato-Bato Pick (with trashtalk)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game">
+  <h1>BATO-BATO PICK</h1>
+  <p>with trashtalk</p>
+  <p>Ikaw: <b id="you">0</b> | AI: <b id="ai">0</b> | Streak: <b id="streak">0</b></p>
+  
+  <div id="hands">
+    <img src="bato-left.png" alt="Bato" class="arena-hand" id="handL">
+    <img src="vs.png" alt="VS" class="vs-img">
+    <img src="bato-right.png" alt="Bato" class="arena-hand" id="handR">
+  </div>
+
+  <p id="message">Pumili ka na, bilis!</p>
+  
+  <div class="choices">
+    <button onclick="play(0)"><img src="bato-left.png" alt="Bato" class="btn-hand">Bato</button>
+    <button onclick="play(1)"><img src="papel-left.png" alt="Papel" class="btn-hand">Papel</button>
+    <button onclick="play(2)"><img src="gunting-left.png" alt="Gunting" class="btn-hand">Gunting</button>
+  </div>
+</div>
+
+<div id="bsod">
+  <h1>:(</h1>
+  <h2>System Crashed!!</h2>
+  <p>Error code: 404</p>
+  <button onclick="restart()">Restart</button>
+  <p><small>izza prank</small></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

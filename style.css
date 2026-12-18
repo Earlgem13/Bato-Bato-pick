@@ -1,0 +1,91 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 20px;
+  background: #275ef6;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+#game { max-width: 400px; 
+  margin: auto; 
+}
+
+h1 { 
+  color: #ffffff; 
+  margin-bottom: 5px; 
+}
+
+#hands {
+  margin: 15px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.arena-hand {
+  width: 95px;
+  height: 95px;
+  object-fit: contain;
+}
+
+.vs-img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+#message {
+   min-height: 70px; 
+   font-size: 18px; 
+   font-weight: bold; 
+}
+
+.choices { 
+  display: flex; 
+  gap: 10px; 
+}
+
+button {
+  flex: 1;
+  padding: 12px 5px;
+  font-size: 16px;
+  font-weight: bold;
+  background: #333;
+  color: #fff;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.btn-hand {
+  display: block;
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  margin: 0 auto 5px auto;
+}
+
+.shake { animation: shake 0.8s;
+ }
+
+@keyframes shake {
+  25% { transform: translateX(-12px); }
+  50% { transform: translateX(12px); }
+  75% { transform: translateX(-12px); }
+}
+
+#bsod {
+  display: none;
+  position: fixed;
+  inset: 0;
+  padding: 40px 25px;
+  background: #0a6fd1;
+  overflow-y: auto;
+}
+#bsod button { 
+  padding: 12px 25px; 
+  background: #fff; 
+  color: #0a6fd1; }
